@@ -1,0 +1,2 @@
+omegaconf~=2.4.0.dev8
+loguru~=0.7.3
